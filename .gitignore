@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.qa_profile/
+media/*.mp4
+media/*.mp3
+media/*.wav
+media/slide_*.png
+.DS_Store

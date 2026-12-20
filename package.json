@@ -1,0 +1,28 @@
+{
+  "name": "mixgate-bnb-nym",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Metadata-private BNB Chain RPC wallet, BEP-20 inspector, and routing audit console over the Nym mixnet.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/*.test.mjs",
+    "benchmark": "node scripts/benchmark.mjs"
+  },
+  "dependencies": {
+    "@nymproject/mix-fetch": "^3.1.2",
+    "@nymproject/mix-tunnel": "^0.3.7",
+    "ethers": "^6.13.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.3",
+    "vite": "^6.0.11"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "generatedAt": "2026-12-20T10:04:16.539Z",
+  "tunnelBringUpMs": 9100,
+  "nymSdkVersion": "@nymproject/mix-fetch@3.1.2 + @nymproject/mix-tunnel@0.3.7",
+  "exitGatewayInfo": "Auto-discovered Nym IPR v1.46.0 (Sphinx 3-hop mixnet)",
+  "clearnetIp": "14.163.204.106",
+  "mixnetExitIp": "185.246.188.212",
+  "ipDiffVerified": true,
+  "leakGuardTest": {
+    "mode": "FAIL_CLOSED",
+    "attemptedHost": "bsc-dataseed.bnbchain.org",
+    "blocked": true,
+    "errorMessage": "Nym Leak Guard blocked direct fetch request to routed host: https://bsc-dataseed.bnbchain.org/"
+  },
+  "flows": [
+    {
+      "id": "bsc-head-gas",
+      "label": "BSC Mainnet Head & Gas Oracle",
+      "rpcMethod": "eth_blockNumber + eth_gasPrice",
+      "host": "bsc-dataseed.bnbchain.org",
+      "clearnetMs": 583,
+      "mixnetMs": 7642,
+      "overheadMs": 7059,
+      "sampleOutput": "Block #140429771, Gas 0.050 Gwei",
+      "verified": true
+    },
+    {
+      "id": "bsc-wallet-bep20",
+      "label": "BSC Mainnet Wallet & BEP-20 USDT Read",
+      "rpcMethod": "eth_getBalance + eth_call(balanceOf)",
+      "host": "bsc-dataseed.bnbchain.org",
+      "clearnetMs": 117,
+      "mixnetMs": 4040,
+      "overheadMs": 3923,
+      "sampleOutput": "0.000000 BNB, 0.0000 USDT",
+      "verified": true
+    },
+    {
+      "id": "bsc-testnet-tx-prep",
+      "label": "BSC Testnet Nonce & Gas Estimate",
+      "rpcMethod": "eth_chainId + eth_getTransactionCount + eth_estimateGas",
+      "host": "data-seed-prebsc-1-s1.bnbchain.org",
+      "clearnetMs": 406,
+      "mixnetMs": 14003,
+      "overheadMs": 13597,
+      "sampleOutput": "Chain 97, Nonce 0, GasEst 21000",
+      "verified": true
+    },
+    {
+      "id": "ip-echo-check",
+      "label": "Source-IP Echo Verification",
+      "rpcMethod": "GET /?format=json",
+      "host": "api.ipify.org",
+      "clearnetMs": 334,
+      "mixnetMs": 6554,
+      "overheadMs": 6220,
+      "sampleOutput": "Clearnet 14.163.204.106 -> Mixnet 185.246.188.212",
+      "verified": true
+    }
+  ]
+}
