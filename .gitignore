@@ -1,8 +1,13 @@
 node_modules/
 dist/
+artifacts/
+.env
+.env.*
 .qa_profile/
 media/*.mp4
 media/*.mp3
 media/*.wav
 media/slide_*.png
+media/concat.txt
+submission_manifest.json
 .DS_Store

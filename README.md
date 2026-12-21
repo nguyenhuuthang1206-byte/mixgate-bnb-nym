@@ -38,6 +38,17 @@ npm run dev       # Starts local Vite dev server
 npm run build     # Type-checks and builds static bundle to dist/
 ```
 
+## Threat Model & Real vs. Simulated Scope
+
+See [THREAT_MODEL.md](./THREAT_MODEL.md) for outbound flow classification, clearnet bootstrap exceptions, fail-closed Leak Guard + CSP enforcement, and exit-node trust boundaries.
+
+| Component | Status | Verification |
+| --- | --- | --- |
+| Live 4-flow Nym Mixnet vs. Clearnet benchmark (`14.163.204.106` vs `185.246.188.212`) | **Real Live Run** | `ROUTING_REPORT.md` & `public/routing-report.json` |
+| Fail-closed runtime Leak Guard + CSP (`connect-src` blocks BSC RPC hosts) | **Real** | `tests/mixgate.test.mjs` |
+| `contracts/MixGateAuditRegistry.sol` (anchors SHA-256 report digest, `>= 3` flows, Leak Guard invariant; zero clearnet IP stored) | **Compiled & ABI-tested** (`solc 0.8.24`, 0 warnings) | `npm run compile`, `npm run estimate:gas`, `tests/auditContract.test.mjs` |
+| BSC Testnet (`chainId 97`) audit registry deployment & E2E tx | **Script-ready** (awaiting testnet `tBNB`) | `npm run deploy:testnet` & `npm run e2e:testnet` |
+
 ## License
 
 MIT
