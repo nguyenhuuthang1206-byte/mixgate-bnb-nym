@@ -372,6 +372,7 @@ export default function App({ leakGuard }: AppProps) {
         </div>
       </header>
 
+      <main>
       <section className="hero">
         <p className="hero-eyebrow">BNB Chain Network-Layer Privacy · @nymproject/mix-fetch v3.1</p>
         <h1 className="hero-title">
@@ -448,7 +449,7 @@ export default function App({ leakGuard }: AppProps) {
         </button>
       </nav>
 
-      <main className="panel-stack">
+      <div className="panel-stack">
         {activeTab === 'wallet' && (
           <div className="two-col">
             <section className="panel">
@@ -876,6 +877,7 @@ export default function App({ leakGuard }: AppProps) {
             )}
           </section>
         )}
+      </div>
       </main>
 
       <footer className="footer">
