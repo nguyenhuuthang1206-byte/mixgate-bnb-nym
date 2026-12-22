@@ -406,6 +406,37 @@ export default function App({ leakGuard }: AppProps) {
           </div>
 
           <div className="kpi-card">
+            <p className="kpi-label">BSC Testnet Audit Registry (97)</p>
+            <p className="kpi-value">
+              <a
+                href="https://testnet.bscscan.com/address/0x939d734251ae9115F6f5a71Dd583dda54493Cfb5"
+                target="_blank"
+                rel="noreferrer"
+                style={{ color: 'inherit', textDecoration: 'underline' }}
+              >
+                0x939d...Cfb5
+              </a>
+            </p>
+            <p className="kpi-meta">
+              <a
+                href="https://repo.sourcify.dev/97/0x939d734251ae9115F6f5a71Dd583dda54493Cfb5"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Sourcify exact_match
+              </a>{' '}
+              ·{' '}
+              <a
+                href="https://testnet.bscscan.com/tx/0x493c3beab1eed9bed61f5777f915e3f4b1d2e286e98796238985ffbc31c9e6d7"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Anchor Tx
+              </a>
+            </p>
+          </div>
+
+          <div className="kpi-card">
             <p className="kpi-label">Bypass Protection</p>
             <p className="kpi-value">{failClosed ? 'FAIL-CLOSED' : 'AUDIT ONLY'}</p>
             <p className="kpi-meta">

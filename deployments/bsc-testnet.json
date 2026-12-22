@@ -1,0 +1,33 @@
+{
+  "network": "bsc-testnet",
+  "chainId": 97,
+  "rpc": "https://bsc-testnet-rpc.publicnode.com",
+  "contractName": "MixGateAuditRegistry",
+  "address": "0x939d734251ae9115F6f5a71Dd583dda54493Cfb5",
+  "deployer": "0xE651f9C2B533b4ab9024BC0019CC667e9e25278f",
+  "txHash": "0xee7e630db749223a52f5f50568ea760bea50adf8bb952374670d8e29f05e08b8",
+  "blockNumber": 149881909,
+  "gasUsed": "473844",
+  "bscscanAddress": "https://testnet.bscscan.com/address/0x939d734251ae9115F6f5a71Dd583dda54493Cfb5",
+  "bscscanTx": "https://testnet.bscscan.com/tx/0xee7e630db749223a52f5f50568ea760bea50adf8bb952374670d8e29f05e08b8",
+  "deployedAt": "2026-12-22T02:40:22.176Z",
+  "verification": {
+    "sourcify": "exact_match",
+    "matchId": "62924616",
+    "sourcifyUrl": "https://repo.sourcify.dev/97/0x939d734251ae9115F6f5a71Dd583dda54493Cfb5",
+    "verifiedAt": "2026-12-22T02:40:47Z",
+    "bscscanVerifyGuid": "z5v7v6wfffkuxwphiqrax29k9ta9th2pnb2re6ccbvgfrctgxt"
+  },
+  "e2e": {
+    "auditId": "0x0b75170014069ad8c9bdcb5edc609f04e312539585dcc13c15e029d2ecc4ee98",
+    "reportDigest": "0xbbf1f01037c8c89674c8d60bd7e2f319969668f3ba79877d03a65f3c2d7778fe",
+    "anchorTx": "0x493c3beab1eed9bed61f5777f915e3f4b1d2e286e98796238985ffbc31c9e6d7",
+    "anchorBlock": 149881922,
+    "bscscanAnchorTx": "https://testnet.bscscan.com/tx/0x493c3beab1eed9bed61f5777f915e3f4b1d2e286e98796238985ffbc31c9e6d7",
+    "checks": {
+      "rejectedLowFlows": true,
+      "rejectedNoLeakGuard": true,
+      "verified": true
+    }
+  }
+}
