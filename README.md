@@ -47,7 +47,7 @@ See [THREAT_MODEL.md](./THREAT_MODEL.md) for outbound flow classification, clear
 | Live 4-flow Nym Mixnet vs. Clearnet benchmark (`redacted` vs `185.246.188.212`) | **Real Live Run** | `ROUTING_REPORT.md` & `public/routing-report.json` |
 | Fail-closed runtime Leak Guard + CSP (`connect-src` blocks BSC RPC hosts) | **Real** | `tests/mixgate.test.mjs` |
 | `contracts/MixGateAuditRegistry.sol` (anchors SHA-256 report digest, `>= 3` flows, Leak Guard invariant; zero clearnet IP stored) | **Live & Verified on BSC Testnet** (`solc 0.8.24`, `exact_match` on Sourcify) | [`0x939d7342...Cfb5`](https://testnet.bscscan.com/address/0x939d734251ae9115F6f5a71Dd583dda54493Cfb5) ([Deploy Tx](https://testnet.bscscan.com/tx/0xee7e630db749223a52f5f50568ea760bea50adf8bb952374670d8e29f05e08b8), Block `#149,881,909`, [Sourcify Exact Match](https://repo.sourcify.dev/97/0x939d734251ae9115F6f5a71Dd583dda54493Cfb5), [`deployments/bsc-testnet.json`](deployments/bsc-testnet.json)) |
-| BSC Testnet (`chainId 97`) E2E flow (`anchorRoutingAudit` of real 4-flow `routing-report.json` SHA-256 digest + 2 negative checks) | **Live On-Chain** | [Anchor Tx](https://testnet.bscscan.com/tx/0x493c3beab1eed9bed61f5777f915e3f4b1d2e286e98796238985ffbc31c9e6d7) (Block `#149,881,922`) |
+| BSC Testnet (`chainId 97`) E2E flow (`anchorRoutingAudit` of real 4-flow `routing-report.json` SHA-256 digest + 2 negative checks) | **Live On-Chain** | [Anchor Tx](https://testnet.bscscan.com/tx/0x5746b7f74863641ee36c14a229339a70d1c68cf8e3e1c1633c6677d7a877d645) (Block `#150,365,987`) |
 
 ## License
 

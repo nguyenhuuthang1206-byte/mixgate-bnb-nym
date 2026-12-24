@@ -427,7 +427,7 @@ export default function App({ leakGuard }: AppProps) {
               </a>{' '}
               ·{' '}
               <a
-                href="https://testnet.bscscan.com/tx/0x493c3beab1eed9bed61f5777f915e3f4b1d2e286e98796238985ffbc31c9e6d7"
+                href="https://testnet.bscscan.com/tx/0x5746b7f74863641ee36c14a229339a70d1c68cf8e3e1c1633c6677d7a877d645"
                 target="_blank"
                 rel="noreferrer"
               >

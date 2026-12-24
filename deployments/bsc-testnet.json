@@ -19,15 +19,19 @@
     "bscscanVerifyGuid": "z5v7v6wfffkuxwphiqrax29k9ta9th2pnb2re6ccbvgfrctgxt"
   },
   "e2e": {
-    "auditId": "0x0b75170014069ad8c9bdcb5edc609f04e312539585dcc13c15e029d2ecc4ee98",
-    "reportDigest": "0xbbf1f01037c8c89674c8d60bd7e2f319969668f3ba79877d03a65f3c2d7778fe",
-    "anchorTx": "0x493c3beab1eed9bed61f5777f915e3f4b1d2e286e98796238985ffbc31c9e6d7",
-    "anchorBlock": 149881922,
-    "bscscanAnchorTx": "https://testnet.bscscan.com/tx/0x493c3beab1eed9bed61f5777f915e3f4b1d2e286e98796238985ffbc31c9e6d7",
+    "auditId": "0xd6f945e8a147ddbff6e3c9c9624f9e78a2015006e22fe206e3f0255555e18b0c",
+    "reportDigest": "0x450c3747e353485b15bbe32d88864574d23251343f4e441f387e0e43125199fe",
+    "anchorTx": "0x5746b7f74863641ee36c14a229339a70d1c68cf8e3e1c1633c6677d7a877d645",
+    "anchorBlock": 150365987,
+    "bscscanAnchorTx": "https://testnet.bscscan.com/tx/0x5746b7f74863641ee36c14a229339a70d1c68cf8e3e1c1633c6677d7a877d645",
     "checks": {
       "rejectedLowFlows": true,
       "rejectedNoLeakGuard": true,
       "verified": true
+    },
+    "supersedes": {
+      "anchorTx": "0x493c3beab1eed9bed61f5777f915e3f4b1d2e286e98796238985ffbc31c9e6d7",
+      "reason": "Report republished with the clearnet baseline IP redacted, so its SHA-256 digest changed."
     }
   }
 }
