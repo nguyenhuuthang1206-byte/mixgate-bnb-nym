@@ -12,7 +12,7 @@ test('routing-report.json exists and verifies real IP diff + 4 flows + leak guar
   assert.equal(fs.existsSync(reportPath), true, 'public/routing-report.json must exist');
   const report = JSON.parse(fs.readFileSync(reportPath, 'utf8'));
 
-  assert.equal(typeof report.clearnetIp, 'string');
+  assert.equal(report.clearnetIp, 'redacted', 'published report must not contain the clearnet IP');
   assert.equal(typeof report.mixnetExitIp, 'string');
   assert.notEqual(report.clearnetIp, report.mixnetExitIp, 'Mixnet exit IP must differ from clearnet IP');
   assert.equal(report.ipDiffVerified, true);

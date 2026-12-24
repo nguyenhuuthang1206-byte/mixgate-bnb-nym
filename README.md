@@ -12,7 +12,7 @@ MixGate moves every identity-bearing BSC RPC flow onto the Nym 3-hop Sphinx mixn
 
 All measurements below were captured live against BNB Smart Chain Mainnet (Chain ID 56), BSC Testnet (Chain ID 97), and `api.ipify.org` via `npm run benchmark` (full machine-readable output in [`ROUTING_REPORT.md`](./ROUTING_REPORT.md) and [`public/routing-report.json`](./public/routing-report.json)):
 
-- **Clearnet Source IP:** `14.163.204.106` (334 ms)
+- **Clearnet Source IP:** `redacted` (334 ms; checked live against the exit IP, withheld from published reports)
 - **Nym Mixnet Exit IP:** `185.246.188.212` (6,554 ms) — **Verified different exit IP**
 - **Tunnel Bring-up:** `9,100 ms` (auto-discovered Nym IPR v1.46.0)
 - **Fail-Closed Leak Guard:** Direct `fetch("https://bsc-dataseed.bnbchain.org/")` intercepted and blocked before network egress.
@@ -44,7 +44,7 @@ See [THREAT_MODEL.md](./THREAT_MODEL.md) for outbound flow classification, clear
 
 | Component | Status | Verification |
 | --- | --- | --- |
-| Live 4-flow Nym Mixnet vs. Clearnet benchmark (`14.163.204.106` vs `185.246.188.212`) | **Real Live Run** | `ROUTING_REPORT.md` & `public/routing-report.json` |
+| Live 4-flow Nym Mixnet vs. Clearnet benchmark (`redacted` vs `185.246.188.212`) | **Real Live Run** | `ROUTING_REPORT.md` & `public/routing-report.json` |
 | Fail-closed runtime Leak Guard + CSP (`connect-src` blocks BSC RPC hosts) | **Real** | `tests/mixgate.test.mjs` |
 | `contracts/MixGateAuditRegistry.sol` (anchors SHA-256 report digest, `>= 3` flows, Leak Guard invariant; zero clearnet IP stored) | **Live & Verified on BSC Testnet** (`solc 0.8.24`, `exact_match` on Sourcify) | [`0x939d7342...Cfb5`](https://testnet.bscscan.com/address/0x939d734251ae9115F6f5a71Dd583dda54493Cfb5) ([Deploy Tx](https://testnet.bscscan.com/tx/0xee7e630db749223a52f5f50568ea760bea50adf8bb952374670d8e29f05e08b8), Block `#149,881,909`, [Sourcify Exact Match](https://repo.sourcify.dev/97/0x939d734251ae9115F6f5a71Dd583dda54493Cfb5), [`deployments/bsc-testnet.json`](deployments/bsc-testnet.json)) |
 | BSC Testnet (`chainId 97`) E2E flow (`anchorRoutingAudit` of real 4-flow `routing-report.json` SHA-256 digest + 2 negative checks) | **Live On-Chain** | [Anchor Tx](https://testnet.bscscan.com/tx/0x493c3beab1eed9bed61f5777f915e3f4b1d2e286e98796238985ffbc31c9e6d7) (Block `#149,881,922`) |

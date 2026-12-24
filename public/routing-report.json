@@ -3,7 +3,7 @@
   "tunnelBringUpMs": 9100,
   "nymSdkVersion": "@nymproject/mix-fetch@3.1.2 + @nymproject/mix-tunnel@0.3.7",
   "exitGatewayInfo": "Auto-discovered Nym IPR v1.46.0 (Sphinx 3-hop mixnet)",
-  "clearnetIp": "14.163.204.106",
+  "clearnetIp": "redacted",
   "mixnetExitIp": "185.246.188.212",
   "ipDiffVerified": true,
   "leakGuardTest": {
@@ -54,7 +54,7 @@
       "clearnetMs": 334,
       "mixnetMs": 6554,
       "overheadMs": 6220,
-      "sampleOutput": "Clearnet 14.163.204.106 -> Mixnet 185.246.188.212",
+      "sampleOutput": "Clearnet redacted -> Mixnet 185.246.188.212",
       "verified": true
     }
   ]

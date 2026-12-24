@@ -9,7 +9,7 @@ Exit Gateway / IPR: `Auto-discovered Nym IPR v1.46.0 (Sphinx 3-hop mixnet)`
 
 | Path | Echo Service | Observed Source IP | Verification |
 | --- | --- | --- | --- |
-| Direct Clearnet (baseline) | `https://api.ipify.org?format=json` | `14.163.204.106` | Baseline host IP |
+| Direct Clearnet (baseline) | `https://api.ipify.org?format=json` | `redacted` | Baseline host IP |
 | Nym Mixnet (`mixFetch`) | `https://api.ipify.org?format=json` | `185.246.188.212` | **VERIFIED DIFFERENT EXIT IP** |
 
 ## 2. Accidental Routing Bypass Prevention (Leak Guard + CSP)
@@ -25,7 +25,7 @@ Exit Gateway / IPR: `Auto-discovered Nym IPR v1.46.0 (Sphinx 3-hop mixnet)`
 | BSC Mainnet Head & Gas Oracle | `eth_blockNumber + eth_gasPrice` | `bsc-dataseed.bnbchain.org` | 583 ms | 7642 ms | +7059 ms | Block #140429771, Gas 0.050 Gwei |
 | BSC Mainnet Wallet & BEP-20 USDT Read | `eth_getBalance + eth_call(balanceOf)` | `bsc-dataseed.bnbchain.org` | 117 ms | 4040 ms | +3923 ms | 0.000000 BNB, 0.0000 USDT |
 | BSC Testnet Nonce & Gas Estimate | `eth_chainId + eth_getTransactionCount + eth_estimateGas` | `data-seed-prebsc-1-s1.bnbchain.org` | 406 ms | 14003 ms | +13597 ms | Chain 97, Nonce 0, GasEst 21000 |
-| Source-IP Echo Verification | `GET /?format=json` | `api.ipify.org` | 334 ms | 6554 ms | +6220 ms | Clearnet 14.163.204.106 -> Mixnet 185.246.188.212 |
+| Source-IP Echo Verification | `GET /?format=json` | `api.ipify.org` | 334 ms | 6554 ms | +6220 ms | Clearnet redacted -> Mixnet 185.246.188.212 |
 
 ## 4. Complete Outbound Flow Classification
 

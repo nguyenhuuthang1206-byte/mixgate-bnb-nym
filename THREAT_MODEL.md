@@ -7,7 +7,7 @@
 | BSC Mainnet Head & Gas (`eth_blockNumber`, `eth_gasPrice`) | **Nym Mixnet** (3-hop Sphinx) | Identity-adjacent timing & RPC telemetry shielded |
 | BSC Wallet & BEP-20 Reads (`eth_getBalance`, `eth_call`) | **Nym Mixnet** | Prevents RPC operator from linking residential IP to portfolio |
 | BSC Testnet Nonce, Gas & `eth_sendRawTransaction` | **Nym Mixnet** | Prevents linking residential IP to signed tx origin |
-| Source-IP Echo (`api.ipify.org`) | **Dual (Clearnet baseline vs. Nym Mixnet)** | Explicit audit flow only to prove IP separation (`14.163.204.106` vs. `185.246.188.212`) |
+| Source-IP Echo (`api.ipify.org`) | **Dual (Clearnet baseline vs. Nym Mixnet)** | Explicit audit flow only to prove IP separation (`redacted` vs. `185.246.188.212`) |
 | Nym Directory Bootstrap (`validator.nymtech.net`) | **Clearnet (bootstrap exception)** | Required to fetch Nym gateway/mixnode topology before Sphinx circuit bring-up; carries zero wallet or BSC data |
 
 ## 2. Attack Vectors & Mitigations

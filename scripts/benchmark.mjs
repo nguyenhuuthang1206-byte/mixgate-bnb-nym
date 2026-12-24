@@ -158,7 +158,8 @@ async function main() {
     tunnelBringUpMs,
     nymSdkVersion: '@nymproject/mix-fetch@3.1.2 + @nymproject/mix-tunnel@0.3.7',
     exitGatewayInfo: 'Auto-discovered Nym IPR v1.46.0 (Sphinx 3-hop mixnet)',
-    clearnetIp: clearIpRun.result,
+    // Compared live below, but never written to published files.
+    clearnetIp: 'redacted',
     mixnetExitIp: mixIpRun.result,
     ipDiffVerified: mixIpRun.result !== clearIpRun.result,
     leakGuardTest: {
@@ -209,7 +210,7 @@ async function main() {
         clearnetMs: clearIpRun.ms,
         mixnetMs: mixIpRun.ms,
         overheadMs: Math.max(0, mixIpRun.ms - clearIpRun.ms),
-        sampleOutput: `Clearnet ${clearIpRun.result} -> Mixnet ${mixIpRun.result}`,
+        sampleOutput: `Clearnet redacted -> Mixnet ${mixIpRun.result}`,
         verified: mixIpRun.result !== clearIpRun.result,
       },
     ],

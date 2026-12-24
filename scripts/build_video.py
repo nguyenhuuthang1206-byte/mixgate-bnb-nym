@@ -58,7 +58,7 @@ SCENES = [
         "id": "04_benchmark",
         "tag": "VERIFIED ROUTING REPORT  ·  4 REAL FLOWS",
         "title": "Live Clearnet vs Nym Mixnet IP Echo & Latency Proof",
-        "sub": "Clearnet IP 14.163.204.106 vs Nym Exit IP 185.246.188.212. Verified across BSC Mainnet head, BEP-20 balanceOf, BSC Testnet gas estimation, and IP echo.",
+        "sub": "Clearnet IP redacted vs Nym Exit IP 185.246.188.212. Verified across BSC Mainnet head, BEP-20 balanceOf, BSC Testnet gas estimation, and IP echo.",
         "img": "03_desktop_benchmark.png",
         "narration": "Our live benchmark verifies a distinct Nym exit IP of 185.246.188.212 compared to our clearnet baseline, and measures latency across four real flows including BSC Mainnet block head, BEP-20 USDT reads, BSC Testnet gas estimation, and source-IP echo. Both Markdown and JSON routing reports export in one click.",
     },
