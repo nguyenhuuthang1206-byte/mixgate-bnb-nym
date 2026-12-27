@@ -1,4 +1,6 @@
 # MixGate — Nym Mixnet RPC Gateway & Audit Console for BNB Chain
+- **Demo Video (1080p):** https://youtu.be/lRG-t-91TY0
+- **HackQuest Submission:** https://www.hackquest.io/projects/MixGate
 
 **MixGate** routes BNB Smart Chain wallet JSON-RPC queries, BEP-20 token reads, gas estimations, and signed raw transaction broadcasts through the **Nym mixnet** (`@nymproject/mix-fetch` + `@nymproject/mix-tunnel`), while enforcing a fail-closed runtime **Leak Guard** and strict **Content Security Policy** to prevent accidental clearnet fallback.
 
