@@ -4,7 +4,7 @@ from PIL import Image, ImageDraw, ImageFont
 import edge_tts
 import imageio_ffmpeg
 
-ROOT = Path(r"D:\Tai Lieu Hoc Tap AI\Tai lieu tao boi AI\AI_Work_Outputs\2026-12-06_KiemTienOnline\BNB_Nym_MixGate")
+ROOT = Path(__file__).resolve().parent.parent
 MEDIA = ROOT / "media"
 MEDIA.mkdir(exist_ok=True)
 FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
